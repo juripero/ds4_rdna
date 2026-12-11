@@ -1,0 +1,8 @@
+{
+  "target": "gfx1201",
+  "version": "0.5.2+gfx1201.paged",
+  "status": "pending_triton_3_8_cross_compile",
+  "note": "Re-run `python compile_gfx1201.py > gfx1201_compile_report.json` in a ROCm/Triton >=3.5.1 environment to record fresh HSACO artifacts for runtime-R wave32 manage and gather_fused4.",
+  "previous_verified_version": "0.5.1+gfx1201.paged",
+  "executed_on_gpu": false
+}

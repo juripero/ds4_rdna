@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vllm-expert-cache"
+version = "0.7.1+gfx1201.rdna4.fused"
+description = "Full Fusion DeepSeek-V4.1 gfx1201 RDNA4 acceleration + host-backed paged expert cache."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+dependencies = []
+
+[project.optional-dependencies]
+test = ["numpy", "pytest"]
+
+[project.entry-points."vllm.general_plugins"]
+expert_cache = "vllm_expert_cache:install"
+
+[tool.setuptools]
+packages = ["vllm_expert_cache", "vllm_expert_cache.backends"]
